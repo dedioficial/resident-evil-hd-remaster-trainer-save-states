@@ -1,0 +1,12 @@
+# Python environment (built by start-trainer.bat on first run)
+.venv/
+__pycache__/
+
+# personal and session data
+states/
+backup-saves/
+config.json
+*.log
+
+# reverse-engineering tools and material: kept only on the original machine
+research/
